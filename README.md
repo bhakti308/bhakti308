@@ -47,11 +47,11 @@ From developing dashboards and tracking KPIs to working on ETL pipelines, Salesf
 
 Because I bring more than just technical skills - I bring curiosity, reliability, and a collaborative mindset.
 
-✨ I enjoy solving problems and finding patterns in data  
-✨ I communicate insights clearly and work well with teams  
-✨ I’m detail-oriented, adaptable, and always eager to grow  
-✨ I can bridge the gap between business needs and technical solutions  
-✨ I genuinely care about building work that is useful, thoughtful, and impactful  
+✨ I enjoy solving problems and finding patterns in data.  
+✨ I communicate insights clearly and work well with teams.  
+✨ I am detail-oriented, adaptable, and always eager to grow.  
+✨ I can bridge the gap between business needs and technical solutions.  
+✨ I genuinely care about building work that is useful, thoughtful, and impactful.  
 
 I love contributing to projects where analytics can simplify decisions, improve processes, and tell a meaningful story.
 
@@ -72,10 +72,6 @@ I love contributing to projects where analytics can simplify decisions, improve 
 💼 **Professional Journey**: Data + business = my comfort zone. I’ve worked on analyzing **large datasets (50K+ records)**, building dashboards, and supporting decision-making using **SQL, Tableau, Power BI, and Salesforce**. Basically, if there’s data and a problem — I’m already interested.
 
 🎓 **Academic Arc**: Currently pursuing my **Master’s in Data Analytics Engineering at Northeastern University**, where I’ve built projects involving **AWS, ETL pipelines, and 1M+ datasets**. It’s been a mix of learning, building, breaking things, and fixing them again (classic data life).
-
-📊 **Data Personality**: Inspired by *Moneyball*, I love using data to challenge assumptions and uncover hidden insights. I’m naturally curious, always asking *“what’s the story behind the numbers?”*, and I enjoy turning complex data into clear, actionable decisions
-
-
 
 ```
 
