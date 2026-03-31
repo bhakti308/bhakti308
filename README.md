@@ -71,7 +71,7 @@ I love contributing to projects where analytics can simplify decisions, improve 
 
 💼 **Professional Journey**: Data + business = my comfort zone. I’ve worked on analyzing **large datasets (50K+ records)**, building dashboards, and supporting decision-making using **SQL, Tableau, Power BI, and Salesforce**. Basically, if there’s data and a problem — I’m already interested.
 
-🎓 **Academic Arc**: Currently pursuing my **Master’s in Data Analytics Engineering at Northeastern University**, where I’ve built projects involving **AWS, ETL pipelines, and 1M+ datasets**. It’s been a mix of learning, building, breaking things, and fixing them again (classic data life).
+🎓 **Academic Arc**: Recent graduate in **Master’s in Data Analytics Engineering at Northeastern University**, where I’ve built projects involving **AWS, ETL pipelines, and 1M+ datasets**. It’s been a mix of learning, building, breaking things, and fixing them again (classic data life).
 
 ```
 
