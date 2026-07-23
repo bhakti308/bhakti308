@@ -134,11 +134,8 @@ I love contributing to projects where analytics can simplify decisions, improve 
 
 ---
 
-## 📫 Let's Connect!
+## 📫 Fact
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/bhakti-paithankar-5b48b51b0/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
 
 <p align="center">
   <img src="https://media.giphy.com/media/LMcB8XospGZO8UQq87/giphy.gif" width="250" alt="Cute coffee GIF">
